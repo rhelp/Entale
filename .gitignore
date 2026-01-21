@@ -3,6 +3,9 @@ target/
 !**/src/main/**/target/
 !**/src/test/**/target/
 
+### Hytale assets ###
+./resources/
+
 ### IntelliJ IDEA ###
 .idea
 .idea/modules.xml
