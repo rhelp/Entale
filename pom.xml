@@ -6,23 +6,34 @@
 
     <groupId>com.entale</groupId>
     <artifactId>Entale</artifactId>
-    <version>2026.01.17-4b0f30090</version>
+    <version>2026.01.24-6e2d4fc36</version>
+
+    <repositories>
+        <!-- Hytale release repository -->
+        <!-- https://maven.hytale.com/release/com/hypixel/hytale/Server/maven-metadata.xml -->
+        <repository>
+            <id>hytale-release</id>
+            <url>https://maven.hytale.com/release</url>
+        </repository>
+        <!-- Hytale pre-release repository -->
+        <!-- https://maven.hytale.com/pre-release/com/hypixel/hytale/Server/maven-metadata.xml -->
+        <repository>
+            <id>hytale-pre-release</id>
+            <url>https://maven.hytale.com/pre-release</url>
+        </repository>
+    </repositories>
 
     <properties>
         <maven.compiler.source>25</maven.compiler.source>
         <maven.compiler.target>25</maven.compiler.target>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
     </properties>
-    <dependencies>
 
+    <dependencies>
         <dependency>
-            <groupId>com.hytale</groupId>
-            <artifactId>hytale-server</artifactId>
-            <version>2026.01.17-4b0f30090</version>
-            <scope>system</scope>
-            <systemPath>
-                C:\Users\RichardHelper\IdeaProjects\Entale\resources\Server\HytaleServer.jar
-            </systemPath>
+            <groupId>com.hypixel.hytale</groupId>
+            <artifactId>Server</artifactId>
+            <version>2026.01.24-6e2d4fc36</version>
         </dependency>
     </dependencies>
 
